@@ -1,11 +1,11 @@
 PatientAge,STAT,Procedures
-Newborns,STAT 1,10
-Newborns,STAT 2,27
-Newborns,STAT 3,53
-Newborns,STAT 4,55
-Newborns,STAT 5,91
-All,STAT 1,691
-All,STAT 2,344
-All,STAT 3,295
-All,STAT 4,193
-All,STAT 5,106
+Newborns,STAT 1,11
+Newborns,STAT 2,29
+Newborns,STAT 3,51
+Newborns,STAT 4,48
+Newborns,STAT 5,96
+All,STAT 1,782
+All,STAT 2,368
+All,STAT 3,284
+All,STAT 4,186
+All,STAT 5,118
